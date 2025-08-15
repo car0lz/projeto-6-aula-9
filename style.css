@@ -1,0 +1,81 @@
+:root {
+    --cor-fundo: #2E1A47; /* Fundo roxo escuro (como o céu noturno de Hogwarts) */
+    --cor-principal: #563E88; /* Roxo, inspirado nas cores de Hogwarts */
+    --cor-secundaria: #4F2C77; /* Roxo mais escuro, lembrando o vestuário de bruxos */
+    --cor-destaque: #FFBF00; /* Ouro, como os detalhes das casas */
+    --cor-destaque-hover: #FFD700; /* Ouro brilhante */
+    --cor-texto: #F1F1F1; /* Texto claro, como as varinhas mágicas */
+    --cor-borda: #F5C518; /* Ouro brilhante para bordas */
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Garamond', serif;
+    margin: 0;
+    background-image: url('https://example.com/hogwarts.jpg'); /* Imagem de Hogwarts (exemplo) */
+    background-size: cover;
+}
+
+.caixa-principal {
+    background-color: var(--cor-principal);
+    border: 2px solid var(--cor-borda);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 0 20px rgba(178, 34, 68, 0.4);
+}
+
+h1 {
+    color: var(--cor-destaque);
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Efeito de sombra para dar um toque mágico */
+}
+
+.caixa-perguntas {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    font-style: italic; /* Letra mágica e cursiva */
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    border: 2px solid var(--cor-destaque);
+    border-radius: 8px;
+    color: var(--cor-texto);
+    padding: 10px 20px;
+    margin: 10px 0;
+    width: 100%;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+button:hover {
+    background-color: var(--cor-destaque-hover);
+    color: var(--cor-principal);
+    transform: scale(1.05);
+}
+
+.caixa-resultado {
+    background-color: var(--cor-secundaria);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: 2px solid var(--cor-destaque);
+    display: none;
+}
+
+.texto-resultado {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--cor-destaque);
+}
